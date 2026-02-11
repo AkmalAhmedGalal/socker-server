@@ -1,0 +1,4 @@
+package com.example.socket_server.models;
+
+public class WebSocketMessage {
+}
